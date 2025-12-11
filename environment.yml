@@ -1,0 +1,13 @@
+name: text_scanner
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.9
+  - tesseract
+  - pip
+  - numpy=1.26
+  - pillow=10.1
+  - opencv=4.9
+  - pip:
+    - pytesseract==0.3.10
